@@ -1,0 +1,60 @@
+---
+title: "My Data Visualization Portfolio - Anupam Shandilya (ashandilya48)"
+format: html
+---
+What you’re about to see (Anupam) is called YAML front-matter
+- and yes, YAML stands for “YAML Ain’t Markup Language” (because the original
+acronym was “Yet Another Markup Language” and they got meta with it! ￿).
+Think of it as the control panel for your Quarto document - it’s where you tell Quarto
+how to dress up your content. Want HTML? PDF? Should code run or just show? It’s
+all configured here in this little language-within-a-language that makes your markdown
+document go from “meh” to “WOW!” ￿
+
+# Welcome
+
+This is a starter Quarto document for the `myFirstAIWebsite` project. Edit this file and run `quarto render index.qmd` to produce an HTML page.
+
+## Example Python Plot
+
+```{python}
+import matplotlib.pyplot as plt
+import numpy as np
+
+x = np.linspace(0, 10, 100)
+y = np.sin(x)
+
+plt.figure(figsize=(6,3))
+plt.plot(x, y, label='sin(x)')
+plt.title('Example sine wave')
+plt.legend()
+plt.tight_layout()
+plt.show()
+```
+
+## Sample data for bar chart
+```{python}
+import matplotlib.pyplot as plt
+import numpy as np
+
+categories = ['A', 'B', 'C', 'D', 'E']
+values = [23, 45, 56, 78, 32]
+plt.figure(figsize=(7, 4.75))
+bars = plt.bar(categories, values, color=['red', 'green', 'blue', 'orange', 'purple'])
+plt.xlabel('Categories')
+plt.ylabel('Values')
+plt.title('Sample Bar Chart')
+# Add value labels on bars
+for bar, value in zip(bars, values):
+    plt.text(bar.get_x() + bar.get_width()/2, bar.get_height() + 1, str(value), ha='center', va='bottom')
+plt.show()
+```
+
+## Next steps
+
+- Render locally with:
+
+```powershell
+quarto render index.qmd
+```
+
+The generated HTML will be in `_site` or next to the source file depending on your Quarto project settings.

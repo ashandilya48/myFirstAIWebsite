@@ -1,0 +1,7 @@
+{
+  "quarto.path": "C:/Users/Anupam/AppData/Local/Programs/Quarto/bin/quarto.exe",
+  "quarto.quartoPath": "C:/Users/Anupam/AppData/Local/Programs/Quarto/bin/quarto.exe",
+  "terminal.integrated.env.windows": {
+    "PATH": "${env:PATH};C:/Users/Anupam/AppData/Local/Programs/Quarto/bin"
+  }
+}
